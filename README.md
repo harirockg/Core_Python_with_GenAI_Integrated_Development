@@ -1,5 +1,3 @@
-# Core_Python_with_GenAI_Integrated_Development
-
 # Core Python with GenAI Integrated Development
 
 This repository contains my practice exercises and capstone project built during the **Core Python with GenAI Integrated Development** training program at **Cisco**.
