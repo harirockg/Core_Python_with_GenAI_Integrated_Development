@@ -1,0 +1,24 @@
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | main:48 - Application started with input=data/app_sample.log, top_n=5
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: data/app_sample.log
+2026-12-13 17:50:10 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 9: Line 9 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=19, Malformed=1, Errors=9, Warnings=4
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-13 17:50:10 | INFO     | LogAnalyzerApp | main:68 - Application completed successfully.
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | main:48 - Application started with input=data/app_sample.log, top_n=5
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: data/app_sample.log
+2026-12-13 18:01:49 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 9: Line 9 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=19, Malformed=1, Errors=9, Warnings=4
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-13 18:01:49 | INFO     | LogAnalyzerApp | main:68 - Application completed successfully.
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | main:48 - Application started with input=data/app_sample.log, top_n=5
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: data/app_sample.log
+2026-12-13 18:02:02 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 9: Line 9 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=19, Malformed=1, Errors=9, Warnings=4
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-13 18:02:02 | INFO     | LogAnalyzerApp | main:68 - Application completed successfully.

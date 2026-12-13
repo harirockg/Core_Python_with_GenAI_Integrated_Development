@@ -1,0 +1,7 @@
+[Wed Dec  9 15:04:40 2026] Attempt 1: invalidpin (Entered: 9232)
+[Wed Dec  9 15:04:53 2026] Attempt 2: validpin (Entered: 1234)
+[Wed Dec  9 15:04:59 2026] Attempt 1: invalidpin (Entered: 2345)
+[Wed Dec  9 15:05:01 2026] Attempt 2: invalidpin (Entered: 3456)
+[Wed Dec  9 15:05:03 2026] Attempt 3: invalidpin (Entered: 4567)
+[Wed Dec  9 15:05:03 2026] Status: pinblocked after 3 failed attempts
+[Wed Dec  9 15:05:10 2026] Attempt 1: validpin (Entered: 1234)

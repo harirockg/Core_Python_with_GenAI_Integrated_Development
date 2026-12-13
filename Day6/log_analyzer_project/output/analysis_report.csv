@@ -1,0 +1,14 @@
+Section,Key / Module,Detail / Error Pattern,Count
+Severity Count,ERROR,Log severity total,9
+Severity Count,INFO,Log severity total,6
+Severity Count,WARNING,Log severity total,4
+Event Category,Database & Persistence,Classified event volume,5
+Event Category,Security & Authentication,Classified event volume,4
+Event Category,General Operations,Classified event volume,4
+Event Category,Infrastructure & Resources,Classified event volume,3
+Event Category,Payment Processing,Classified event volume,2
+Event Category,Network & Connectivity,Classified event volume,1
+Top Error #1,db.connector,ConnectionTimeoutError: Failed to acquire connection within <N>ms,4
+Top Error #2,payment.gateway,PaymentDeclinedException: Transaction tx_<ID> rejected by upstream bank,2
+Top Error #3,auth.service,TokenValidationError: Expired JWT signature for session_id=<ID>,2
+Top Error #4,network.router,PacketDropAlert: Interface Gi0/1 dropped 142 packets,1
