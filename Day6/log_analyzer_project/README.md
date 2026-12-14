@@ -6,6 +6,12 @@ A modular Python CLI utility that streams application log files using iterators,
 - **Participant 1 (`src/parser.py`)**: Generator-based file streaming, regex log extraction, message normalization, and event classification.
 - **Participant 2 (`src/analyzer.py`, `src/logger_config.py`, `tests/`)**: `Counter`-based frequency analysis, top recurring error ranking, TXT/CSV report generation, operational logging, and unit testing.
 
+## 👥 Team Allocation
+
+| Participant | Contribution |
+|---|---|
+| **Ashutosh Kumar Singh** | `parser.py`,`analyzer.py` – Log streaming, regex parsing, data normalization, event classification, error detection & severity analysis. |
+| **Harivansh Chauhan** | `logger_config.py`, `tests/` – Logging configuration, log management, report generation, unit testing, output validation & error handling. |
 
 ## 🚀 Live Interactive Web Dashboard
 
