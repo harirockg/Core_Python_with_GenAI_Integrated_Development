@@ -16,5 +16,9 @@ cd Day6/log_analyzer_project
 python3 main.py
 python3 -m unittest discover -s tests -v
 
-### 🚀 Live Web Dashboard Streamlit
-**[Click here to open the Live Streamlit Log Analyzer Dashboard]([https://aapka-copied-url.streamlit.app](https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/))**
+
+## 🚀 Live Interactive Web Dashboard
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/)
+
+> **Try it directly in your browser (No installation required):** Upload any `.log` or `.txt` file, filter by custom day windows (`7`, `10`, `15`, or `All Days`), inspect recurring errors, and download `.txt` / `.csv` reports in one click.
