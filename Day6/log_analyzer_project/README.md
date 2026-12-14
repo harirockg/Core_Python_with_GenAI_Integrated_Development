@@ -34,3 +34,7 @@ python3 main.py --input data/app_sample.log --top-n 5
 
 # Run automated test suite
 python3 -m unittest discover -s tests -v
+
+cd Day6/log_analyzer_project
+python3 main.py
+python3 -m unittest discover -s tests -v
