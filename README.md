@@ -12,7 +12,11 @@ Located inside `Day6/log_analyzer_project/`, this utility automates application 
 
 ## 🚀 Live Interactive Web Dashboard
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/)
+<p align="left">
+  <a href="https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_STREAMLIT_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Streamlit Dashboard" height="48" />
+  </a>
+</p>
 
 > **Try it directly in your browser (No installation required):** Upload any `.log` or `.txt` file, filter by custom day windows (`7`, `10`, `15`, or `All Days`), inspect recurring errors, and download `.txt` / `.csv` reports in one click.
 
