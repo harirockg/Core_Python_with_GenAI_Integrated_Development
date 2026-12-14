@@ -144,3 +144,126 @@ TypeError: __init__() got an unexpected keyword argument 'source_file'
 2026-12-14 10:10:24 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
 2026-12-14 10:10:24 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
 2026-12-14 10:10:24 | INFO     | LogAnalyzerApp | main:194 - Application completed successfully.
+2026-12-14 10:35:54 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:35:54 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmp1uv6s3f9.log
+2026-12-14 10:35:54 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:35:54 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:35:54 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:35:54 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:35:54 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=67, Warnings=33
+2026-12-14 10:35:54 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:35:54 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:35:54 | ERROR    | LogAnalyzerApp | main:307 - Streamlit execution failed: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 210, in main
+    error_rows = [
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 217, in <listcomp>
+    for idx, ((module, message), count) in enumerate(top_errors, start=1)
+ValueError: too many values to unpack (expected 2)
+2026-12-14 10:36:05 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpoj_c3xe_.log
+2026-12-14 10:36:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:36:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:36:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:05 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:36:05 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=21, Warnings=10
+2026-12-14 10:36:05 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:36:05 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:36:05 | ERROR    | LogAnalyzerApp | main:307 - Streamlit execution failed: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 210, in main
+    error_rows = [
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 217, in <listcomp>
+    for idx, ((module, message), count) in enumerate(top_errors, start=1)
+ValueError: too many values to unpack (expected 2)
+2026-12-14 10:36:23 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:36:23 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpvzq7ez_g.log
+2026-12-14 10:36:23 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:23 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:36:23 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:36:23 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:23 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=67, Warnings=33
+2026-12-14 10:36:23 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:36:23 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:36:23 | ERROR    | LogAnalyzerApp | main:307 - Streamlit execution failed: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 210, in main
+    error_rows = [
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 217, in <listcomp>
+    for idx, ((module, message), count) in enumerate(top_errors, start=1)
+ValueError: too many values to unpack (expected 2)
+2026-12-14 10:36:50 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpmwg41inq.log
+2026-12-14 10:36:50 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:50 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:36:50 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:36:50 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:36:50 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:36:50 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=29, Warnings=14
+2026-12-14 10:36:50 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:36:50 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:36:50 | ERROR    | LogAnalyzerApp | main:307 - Streamlit execution failed: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 210, in main
+    error_rows = [
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 217, in <listcomp>
+    for idx, ((module, message), count) in enumerate(top_errors, start=1)
+ValueError: too many values to unpack (expected 2)
+2026-12-14 10:39:43 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpf6rk3ihe.log
+2026-12-14 10:39:43 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:39:43 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:39:43 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:39:43 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:39:43 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:39:43 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=21, Warnings=10
+2026-12-14 10:39:43 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:39:43 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:39:43 | ERROR    | LogAnalyzerApp | main:318 - Streamlit execution failed: 0
+Traceback (most recent call last):
+  File "/Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/streamlit_app.py", line 217, in main
+    module, message, count = str(item[0]), str(item), 1
+KeyError: 0
+2026-12-14 10:41:05 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:41:05 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpncr0kj1b.log
+2026-12-14 10:41:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:41:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:41:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:41:05 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:41:05 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=67, Warnings=33
+2026-12-14 10:41:05 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:41:05 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:41:38 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmprp93v8xd.log
+2026-12-14 10:41:38 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:41:38 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:41:38 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:41:38 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:41:38 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:41:38 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=11, Warnings=5
+2026-12-14 10:41:38 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:41:38 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:42:02 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmp7ihah7xs.log
+2026-12-14 10:42:02 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:42:02 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:42:02 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:42:02 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:42:02 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:42:02 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=11, Warnings=5
+2026-12-14 10:42:02 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:42:02 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 10:42:09 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /var/folders/pt/41q55j4n79g53_mvqxgz2j5m0000gn/T/tmpi6f1_lrd.log
+2026-12-14 10:42:09 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:42:09 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 10:42:09 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 10:42:09 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 10:42:09 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 10:42:09 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=19, Warnings=9
+2026-12-14 10:42:09 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: output/analysis_report.txt
+2026-12-14 10:42:09 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: output/analysis_report.csv
+2026-12-14 11:33:08 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 11:33:08 | INFO     | LogAnalyzerApp | stream_log_lines:48 - Opening log file stream: /Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/data/app_sample.log
+2026-12-14 11:33:08 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 28: Line 28 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 11:33:08 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 77: Line 77 does not match expected log format: CORRUPTED BINARY STREAM SEGMENT - UNABLE TO DECODE HEADER
+2026-12-14 11:33:08 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 138: Line 138 does not match expected log format: MALFORMED TRACE ENTRY - INCOMPLETE PAYLOAD BUFFER
+2026-12-14 11:33:08 | WARNING  | LogAnalyzerApp | parse_log_iterator:134 - Skipped malformed log entry at line 187: Line 187 does not match expected log format: MALFORMED LINE WITHOUT TIMESTAMP OR LEVEL - CORRUPTED TRACE DUMP
+2026-12-14 11:33:08 | INFO     | LogAnalyzerApp | process_stream:58 - Aggregation complete. Parsed=194, Malformed=4, Errors=67, Warnings=33
+2026-12-14 11:33:08 | INFO     | LogAnalyzerApp | export_text_report:153 - Text report saved to: /Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/output/analysis_report.txt
+2026-12-14 11:33:08 | INFO     | LogAnalyzerApp | export_csv_report:184 - CSV report saved to: /Users/harivcha/Desktop/Python_with_Gen_AI/Day6/log_analyzer_project/output/analysis_report.csv

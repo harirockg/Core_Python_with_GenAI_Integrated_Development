@@ -2,8 +2,8 @@
 OPERATIONAL LOG ANALYSIS & ERROR MONITORING REPORT
 ========================================================================
 Source Log File   : data/app_sample.log
-Report Generated  : 2026-12-14 10:10:24
-Log Time Window   : 2026-12-04 08:05:12,940  -->  2026-12-13 08:20:31,940
+Report Generated  : 2026-12-14 11:33:08
+Log Time Window   : 2026-11-14 08:01:12,110  -->  2026-12-13 08:20:31,940
 ------------------------------------------------------------------------
 1. FILE PROCESSING & SEVERITY OVERVIEW
 ------------------------------------------------------------------------
@@ -11,35 +11,35 @@ Log Time Window   : 2026-12-04 08:05:12,940  -->  2026-12-13 08:20:31,940
   Successfully Parsed   : 194
   Malformed / Skipped   : 4
 
-  INFO Entries          : 33
-  WARNING Entries       : 13
-  ERROR/CRITICAL        : 27
+  INFO Entries          : 94
+  WARNING Entries       : 33
+  ERROR/CRITICAL        : 67
 ------------------------------------------------------------------------
 2. EVENT CLASSIFICATION BREAKDOWN
 ------------------------------------------------------------------------
-  General Operations             : 21
-  Security & Authentication      : 17
-  Database & Persistence         : 17
-  Infrastructure & Resources     : 9
-  Payment Processing             : 6
-  Network & Connectivity         : 3
+  General Operations             : 58
+  Security & Authentication      : 46
+  Database & Persistence         : 44
+  Infrastructure & Resources     : 22
+  Payment Processing             : 15
+  Network & Connectivity         : 9
 ------------------------------------------------------------------------
 3. TOP 5 RECURRING ERRORS
 ------------------------------------------------------------------------
-  #1 [12x] (db.connector) -> ConnectionTimeoutError: Failed to acquire connection within <N>ms
-  #2 [6x] (auth.service) -> TokenValidationError: Expired JWT signature for session_id=<ID>
-  #3 [6x] (payment.gateway) -> PaymentDeclinedException: Transaction tx_<ID> rejected by upstream bank
-  #4 [1x] (network.router) -> PacketDropAlert: Interface Gi0/1 dropped 137 packets
-  #5 [1x] (network.router) -> PacketDropAlert: Interface Gi0/1 dropped 152 packets
+  #1 [29x] (db.connector) -> ConnectionTimeoutError: Failed to acquire connection within <N>ms
+  #2 [15x] (payment.gateway) -> PaymentDeclinedException: Transaction tx_<ID> rejected by upstream bank
+  #3 [14x] (auth.service) -> TokenValidationError: Expired JWT signature for session_id=<ID>
+  #4 [1x] (network.router) -> PacketDropAlert: Interface Gi0/1 dropped 118 packets
+  #5 [1x] (network.router) -> PacketDropAlert: Interface Gi0/1 dropped 156 packets
 ------------------------------------------------------------------------
 4. ACTIVE MODULES BY LOG VOLUME
 ------------------------------------------------------------------------
-  auth.service                   : 17
-  db.connector                   : 17
-  api.gateway                    : 15
-  worker.queue                   : 6
-  payment.gateway                : 6
-  cache.redis                    : 5
-  disk.monitor                   : 4
-  network.router                 : 3
+  auth.service                   : 46
+  db.connector                   : 44
+  api.gateway                    : 42
+  worker.queue                   : 16
+  payment.gateway                : 15
+  cache.redis                    : 12
+  disk.monitor                   : 10
+  network.router                 : 9
 ========================================================================
