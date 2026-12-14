@@ -17,7 +17,7 @@ Located inside `Day6/log_analyzer_project/`, this utility automates application 
 | **Ashutosh Kumar Singh** | `parser.py`,`analyzer.py` – Log streaming, regex parsing, data normalization, event classification, error detection & severity analysis. |
 | **Harivansh Chauhan** | `logger_config.py`, `tests/` – Logging configuration, log management, report generation, unit testing, output validation & error handling. |
 
-## 🚀 Live Interactive Web Dashboard
+## 🚀 Live Interactive Web Dashboard!!
 
 <p align="left">
   <a href="https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/" target="_blank">
@@ -27,7 +27,7 @@ Located inside `Day6/log_analyzer_project/`, this utility automates application 
 
 > **Try it directly in your browser (No installation required):** Upload any `.log` or `.txt` file, filter by custom day windows (`7`, `10`, `15`, or `All Days`), inspect recurring errors, and download `.txt` / `.csv` reports in one click.
 
-### Run the Project
+### Run the Project 
 ```bash
 cd Day6/log_analyzer_project
 python3 main.py
