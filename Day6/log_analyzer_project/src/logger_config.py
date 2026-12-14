@@ -67,20 +67,25 @@ class ISTFormatter(logging.Formatter):
 
 
 def setup_app_logger(log_file_path: str = "output/tool_execution.log") -> logging.Logger:
-    """Initialize and return the tool execution logger with IST timestamps."""
+    """Initialize and return LogAnalyzerApp logger with IST timestamps."""
     log_path = Path(log_file_path)
     log_path.parent.mkdir(parents=True, exist_ok=True)
 
-    logger = logging.getLogger("log_analyzer_tool")
-    logger.setLevel(logging.INFO)
+    formatter = ISTFormatter(
+        "%(asctime)s | %(levelname)-8s | %(name)s | %(funcName)s:%(lineno)d - %(message)s"
+    )
 
-    # Prevent duplicate log lines across Streamlit reruns
-    if logger.handlers:
-        logger.handlers.clear()
+    # Configure both LogAnalyzerApp and root logger so all modules inherit IST time
+    for logger_name in ("LogAnalyzerApp", ""):
+        target_logger = logging.getLogger(logger_name)
+        target_logger.setLevel(logging.INFO)
+        if target_logger.handlers:
+            target_logger.handlers.clear()
 
-    file_handler = logging.FileHandler(log_path, encoding="utf-8")
-    formatter = ISTFormatter("%(asctime)s | %(levelname)s | %(message)s")
-    file_handler.setFormatter(formatter)
-    logger.addHandler(file_handler)
+        file_handler = logging.FileHandler(log_path, encoding="utf-8")
+        file_handler.setFormatter(formatter)
+        target_logger.addHandler(file_handler)
 
-    return logger
+    app_logger = logging.getLogger("LogAnalyzerApp")
+    app_logger.propagate = False
+    return app_logger
