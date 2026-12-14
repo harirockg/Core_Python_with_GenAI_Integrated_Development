@@ -35,6 +35,16 @@ python3 main.py --input data/app_sample.log --top-n 5
 # Run automated test suite
 python3 -m unittest discover -s tests -v
 
-cd Day6/log_analyzer_project
+
+
+# 1. Full 30-day report (default)
 python3 main.py
+
+# 2. "Show the last 7 days"
+python3 main.py --days 7
+
+# 3. "Show the last 10 days"
+python3 main.py --days 10
+
+# 4. Run automated unit tests to verify functionality
 python3 -m unittest discover -s tests -v

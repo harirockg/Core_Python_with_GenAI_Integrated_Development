@@ -1,0 +1,4 @@
+2026-12-14 09:23:45 | INFO     | LogAnalyzerApp | main:48 - Application started with input=data/app_sample.log, top_n=5
+2026-12-14 09:23:45 | INFO     | LogAnalyzerApp | process_stream:37 - Starting Counter-based log stream aggregation...
+2026-12-14 09:23:45 | ERROR    | LogAnalyzerApp | stream_log_lines:41 - Input log file not found: data/app_sample.log
+2026-12-14 09:23:45 | CRITICAL | LogAnalyzerApp | main:72 - File not found: Log file does not exist: data/app_sample.log
