@@ -7,12 +7,14 @@ for the Log File Analyzer & Error Monitoring Tool.
 from collections import Counter
 import csv
 from datetime import datetime
+import logging
 from pathlib import Path
 import re
 from typing import Any, Dict, Iterable, List, Tuple
 from zoneinfo import ZoneInfo
 
 IST_TZ = ZoneInfo("Asia/Kolkata")
+logger = logging.getLogger("LogAnalyzerApp")
 
 
 class LogAnalyzer:
@@ -35,7 +37,12 @@ class LogAnalyzer:
             r"\1=<ID>",
         ),
         (re.compile(r"\b(?:sess|tx|req|usr)_[A-Za-z0-9]+\b", re.IGNORECASE), "<ID>"),
-        (re.compile(r"\b\d+(?:\.\d+)?\s*(?:ms|s|sec|seconds|KB|MB|GB|%)\b", re.IGNORECASE), "<NUM>"),
+        (
+            re.compile(
+                r"\b\d+(?:\.\d+)?\s*(?:ms|s|sec|seconds|KB|MB|GB|%)\b", re.IGNORECASE
+            ),
+            "<NUM>",
+        ),
         (re.compile(r"\b\d+\b"), "<N>"),
     ]
 
@@ -66,18 +73,31 @@ class LogAnalyzer:
         text = f"{module} {message}".lower()
         if any(k in text for k in ("db", "sql", "database", "query", "connection")):
             return "Database & Storage"
-        if any(k in text for k in ("auth", "jwt", "token", "login", "password", "permission")):
+        if any(
+            k in text
+            for k in ("auth", "jwt", "token", "login", "password", "permission")
+        ):
             return "Authentication & Security"
-        if any(k in text for k in ("payment", "tx", "checkout", "billing", "transaction")):
+        if any(
+            k in text for k in ("payment", "tx", "checkout", "billing", "transaction")
+        ):
             return "Payments & Transactions"
-        if any(k in text for k in ("network", "router", "packet", "dns", "socket", "timeout")):
+        if any(
+            k in text
+            for k in ("network", "router", "packet", "dns", "socket", "timeout")
+        ):
             return "Network & Connectivity"
-        if any(k in text for k in ("cache", "redis", "memory", "disk", "cpu", "queue", "worker")):
+        if any(
+            k in text
+            for k in ("cache", "redis", "memory", "disk", "cpu", "queue", "worker")
+        ):
             return "Infrastructure & Workers"
         return "Application & API"
 
     def process_stream(self, records: Iterable[Dict[str, str]]) -> None:
         """Consume parsed log records lazily and update all analytical counters."""
+        logger.info("Starting Counter-based log stream aggregation...")
+
         for rec in records:
             timestamp = rec.get("timestamp", "").strip()
             level = rec.get("level", "INFO").strip().upper()
@@ -97,6 +117,23 @@ class LogAnalyzer:
                 signature = self.normalize_message(message)
                 self.error_patterns[(module, signature)] += 1
 
+        parsed_count = self.stream_stats.get(
+            "parsed_lines", sum(self.level_counts.values())
+        )
+        malformed_count = self.stream_stats.get("malformed_lines", 0)
+        error_total = self.level_counts.get("ERROR", 0) + self.level_counts.get(
+            "CRITICAL", 0
+        )
+        warning_total = self.level_counts.get("WARNING", 0)
+
+        logger.info(
+            "Aggregation complete. Parsed=%d, Malformed=%d, Errors=%d, Warnings=%d",
+            parsed_count,
+            malformed_count,
+            error_total,
+            warning_total,
+        )
+
     def get_top_errors(self) -> List[Dict[str, Any]]:
         """Return the Top-N recurring ERROR/CRITICAL root-cause patterns."""
         results: List[Dict[str, Any]] = []
@@ -114,7 +151,9 @@ class LogAnalyzer:
         """Generate a formatted executive text summary with IST generation timestamp."""
         generated_ist = datetime.now(IST_TZ).strftime("%Y-%m-%d %H:%M:%S IST")
         total_valid = sum(self.level_counts.values())
-        error_total = self.level_counts.get("ERROR", 0) + self.level_counts.get("CRITICAL", 0)
+        error_total = self.level_counts.get("ERROR", 0) + self.level_counts.get(
+            "CRITICAL", 0
+        )
         error_rate = round((error_total / total_valid) * 100, 2) if total_valid else 0.0
 
         time_range = (
@@ -151,7 +190,9 @@ class LogAnalyzer:
                     f"   #{rank} [{err['count']}x] ({err['module']}) -> {err['message']}"
                 )
         else:
-            lines.append("   No ERROR or CRITICAL entries detected in the selected window.")
+            lines.append(
+                "   No ERROR or CRITICAL entries detected in the selected window."
+            )
 
         lines.append("-" * 74)
         lines.append("3. OPERATIONAL DOMAIN BREAKDOWN")
@@ -170,6 +211,7 @@ class LogAnalyzer:
         out_file.parent.mkdir(parents=True, exist_ok=True)
         summary = self.build_text_summary(source_name)
         out_file.write_text(summary, encoding="utf-8")
+        logger.info("Text report saved to: %s", output_path)
         return str(out_file)
 
     def export_csv_report(self, output_path: str) -> str:
@@ -200,4 +242,5 @@ class LogAnalyzer:
                     ]
                 )
 
+        logger.info("CSV report saved to: %s", output_path)
         return str(out_file)
