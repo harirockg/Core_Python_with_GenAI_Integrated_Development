@@ -10,6 +10,13 @@ Located inside `Day6/log_analyzer_project/`, this utility automates application 
 - **Normalizes & Classifies Events:** Replaces dynamic IDs (`tx_<ID>`, `session_id=<ID>`, `<N>ms`) so identical root-cause errors group together, and categorizes events by operational domain (Database, Security, Payment, Network, Infrastructure).
 - **Analyzes & Exports Reports:** Uses `collections.Counter` to count severity levels and rank top recurring errors, printing a console summary and exporting structured `analysis_report.txt`, `analysis_report.csv`, and an internal `tool_execution.log` while safely skipping malformed lines.
 
+## 👥 Team Allocation
+
+| Participant | Contribution |
+|---|---|
+| **Ashutosh Kumar Singh** | `parser.py`,`analyzer.py` – Log streaming, regex parsing, data normalization, event classification, error detection & severity analysis. |
+| **Harivansh Chauhan** | `logger_config.py`, `tests/` – Logging configuration, log management, report generation, unit testing, output validation & error handling. |
+
 ## 🚀 Live Interactive Web Dashboard
 
 <p align="left">
