@@ -6,6 +6,22 @@ A modular Python CLI utility that streams application log files using iterators,
 - **Participant 1 (`src/parser.py`)**: Generator-based file streaming, regex log extraction, message normalization, and event classification.
 - **Participant 2 (`src/analyzer.py`, `src/logger_config.py`, `tests/`)**: `Counter`-based frequency analysis, top recurring error ranking, TXT/CSV report generation, operational logging, and unit testing.
 
+
+## 🚀 Live Interactive Web Dashboard
+
+<p align="left">
+  <a href="https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_STREAMLIT_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Streamlit Dashboard" height="48" />
+  </a>
+</p>
+
+> **Try it directly in your browser (No installation required):** Upload any `.log` or `.txt` file, filter by custom day windows (`7`, `10`, `15`, or `All Days`), inspect recurring errors, and download `.txt` / `.csv` reports in one click.
+
+Team Members:-
+1)Harivansh Chauhan
+2)Ashutosh Kumar Singh
+
+
 ## Project Structure
 ```text
 log_analyzer_project/
