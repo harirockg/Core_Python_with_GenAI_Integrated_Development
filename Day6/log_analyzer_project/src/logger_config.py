@@ -1,6 +1,7 @@
 """
 logger_config.py
 Configures structured application audit logging in local IST (Asia/Kolkata) timezone.
+Overwrites previous execution logs on every new run so only current session logs remain.
 """
 
 from datetime import datetime
@@ -22,7 +23,7 @@ class ISTFormatter(logging.Formatter):
 
 
 def setup_app_logger(log_file_path: str = "output/tool_execution.log") -> logging.Logger:
-    """Initialize and return LogAnalyzerApp logger with IST timestamps."""
+    """Initialize LogAnalyzerApp logger in overwrite mode ('w') with IST timestamps."""
     log_path = Path(log_file_path)
     log_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -30,14 +31,16 @@ def setup_app_logger(log_file_path: str = "output/tool_execution.log") -> loggin
         "%(asctime)s | %(levelname)-8s | %(name)s | %(funcName)s:%(lineno)d - %(message)s"
     )
 
-    # Configure both LogAnalyzerApp and root logger so all modules inherit IST time
+    # Clear old handlers and open with mode="w" so previous run logs are wiped clean
     for logger_name in ("LogAnalyzerApp", ""):
         target_logger = logging.getLogger(logger_name)
         target_logger.setLevel(logging.INFO)
         if target_logger.handlers:
+            for handler in target_logger.handlers:
+                handler.close()
             target_logger.handlers.clear()
 
-        file_handler = logging.FileHandler(log_path, encoding="utf-8")
+        file_handler = logging.FileHandler(log_path, mode="w", encoding="utf-8")
         file_handler.setFormatter(formatter)
         target_logger.addHandler(file_handler)
 
