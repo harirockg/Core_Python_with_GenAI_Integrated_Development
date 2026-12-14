@@ -15,3 +15,6 @@ Located inside `Day6/log_analyzer_project/`, this utility automates application 
 cd Day6/log_analyzer_project
 python3 main.py
 python3 -m unittest discover -s tests -v
+
+### 🚀 Live Web Dashboard Streamlit
+**[Click here to open the Live Streamlit Log Analyzer Dashboard]([https://aapka-copied-url.streamlit.app](https://corepythonwithgenaiintegrateddevelopment-m8xt9sv6emubvpjhqk9ej.streamlit.app/))**
